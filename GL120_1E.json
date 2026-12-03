@@ -1,9 +1,9 @@
 {
   "devices": {
     "GL120_1E": {
-      "version": "1.4",
+      "version": "1.5",
       "platform": "esp8266",
-      "bin": "https://raw.githubusercontent.com/MahmoudTahoon2022/GL120_1E/main/1.4.bin",
+      "bin": "https://raw.githubusercontent.com/MahmoudTahoon2022/GL120_1E/main/1.5.bin",
       "force": false
     }
   }
